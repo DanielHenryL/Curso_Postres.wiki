@@ -2,6 +2,6 @@
 [Home](Home)
 
 ## body
-[Instalaciones](instalaciones)
+[Instalaciones](Instalaciones)
 
 ## footer
