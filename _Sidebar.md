@@ -3,5 +3,5 @@
 
 ## body
 [Instalaciones](Instalaciones)
-
+[Contact](Contact)
 ## footer
