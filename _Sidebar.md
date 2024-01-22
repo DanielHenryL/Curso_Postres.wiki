@@ -1,7 +1,8 @@
 ## Header
-[Home](Home)
+* [Home](Home)
 
 ## body
-[Instalaciones](Instalaciones)
-[Contact](Contact)
+1. [Instalaciones](Instalaciones)
+2. [Contact](Contact)
 ## footer
+* [Footer](Footer)
