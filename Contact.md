@@ -1,0 +1,1 @@
+## Soy programador fullstack en Angular y Nest
